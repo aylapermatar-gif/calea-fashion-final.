@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | CALÉA</title>
+<meta name="description" content="CALÉA – Women's Fashion Boutique. Koleksi feminin ala Korea, coquette, dan elegant casual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.addEventListener('error',function(e){if(e.target.tagName==='IMG')e.target.classList.add('broken')},true)</script>
+</head>
+<body data-page="checkout">
+<header id="site-header"></header>
+<main>
+
+<section class="sec">
+  <div class="head"><h1 class="h2">Checkout</h1></div>
+  <div class="two" id="checkWrap">
+    <form id="checkForm" class="box form" novalidate>
+      <label>Nama lengkap<input name="name" autocomplete="name"><em></em></label>
+      <label>Nomor telepon<input name="phone" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"><em></em></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><em></em></label>
+      <label>Alamat lengkap<textarea name="address" rows="3" autocomplete="street-address"></textarea><em></em></label>
+      <div class="row2"><label>Kota<input name="city" autocomplete="address-level2"><em></em></label><label>Kode pos<input name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"><em></em></label></div>
+      <fieldset><legend>Metode pembayaran</legend>
+        <label class="pay"><input type="radio" name="pay" value="Transfer Bank"> Transfer Bank (BCA, Mandiri, BNI)</label>
+        <label class="pay"><input type="radio" name="pay" value="E-Wallet"> E-Wallet (GoPay, OVO, DANA)</label>
+        <label class="pay"><input type="radio" name="pay" value="COD"> Bayar di tempat (COD)</label>
+        <em></em>
+      </fieldset>
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+    <aside class="box" id="orderSummary"></aside>
+  </div>
+  <div id="done" class="box done" hidden></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="produk.js"></script>
+<script src="cart.js"></script>
+<script src="app.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>
